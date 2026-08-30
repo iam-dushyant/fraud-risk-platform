@@ -2,13 +2,16 @@ import torch
 from torch import nn
 
 class FraudMLP(nn.Module):
-    def __init__(self, n_features: int):
+    def __init__(self, n_features: int, hidden_width: int = 64):
         super().__init__()
+        second_width = max(hidden_width // 2, 8)
         self.net = nn.Sequential(
-            nn.Linear(n_features, 64), nn.ReLU(),
+            nn.Linear(n_features, hidden_width),
+            nn.ReLU(),
             nn.Dropout(0.15),
-            nn.Linear(64, 32), nn.ReLU(),
-            nn.Linear(32, 1),
+            nn.Linear(hidden_width, second_width),
+            nn.ReLU(),
+            nn.Linear(second_width, 1),
         )
 
     def forward(self, x):

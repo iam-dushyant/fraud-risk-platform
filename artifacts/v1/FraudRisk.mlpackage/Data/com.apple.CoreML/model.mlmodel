@@ -1,0 +1,287 @@
+ê
+
+features
+*
+†ÄR
+var_19
+*
+†Ä¢ﬁ¢+
+$com.github.apple.coremltools.version9.0¢3
+#com.github.apple.coremltools.sourcetorch==2.7.0¢:
++com.github.apple.coremltools.source_dialectTorchScript¢:
+,com.github.apple.coremltools.conversion_date
+2026-08-30≤Çï
+mainå
+
+features
+
+
+CoreML5‡
+CoreML5‘var_19t
+const 
+features_to_fp16_dtype_0
+*
+val
+
+
+"
+fp16*.
+name&
+
+"
+features_to_fp16_dtype_0†
+const*
+net_0_weight_to_fp16
+
+
+@
+*?
+val8
+
+
+@
+*"
+@model_path/weights/weight.bin@**
+name"
+
+"
+net_0_weight_to_fp16ë
+const"
+net_0_bias_to_fp16
+
+
+
+@*:
+val3
+
+
+
+@*#
+@model_path/weights/weight.binÄ	*(
+name 
+
+"
+net_0_bias_to_fp16Ü
+cast%
+dtype
+
+features_to_fp16_dtype_0
+x
+
+
+features&
+features_to_fp16
+
+
+
+*
+name
+
+
+"
+cast_1ª
+linear
+bias
+
+net_0_bias_to_fp16"
+weight
+
+net_0_weight_to_fp16
+x
+
+features_to_fp16(
+linear_0_cast_fp16
+
+
+
+@*(
+name 
+
+"
+linear_0_cast_fp16u
+relu
+x
+
+linear_0_cast_fp16'
+input_3_cast_fp16
+
+
+
+@*'
+name
+
+"
+input_3_cast_fp16°
+const*
+net_3_weight_to_fp16
+
+
+ 
+@*@
+val9
+
+
+ 
+@*#
+@model_path/weights/weight.bin¿
+**
+name"
+
+"
+net_3_weight_to_fp16ë
+const"
+net_3_bias_to_fp16
+
+
+
+ *:
+val3
+
+
+
+ *#
+@model_path/weights/weight.binÄ+*(
+name 
+
+"
+net_3_bias_to_fp16º
+linear
+bias
+
+net_3_bias_to_fp16"
+weight
+
+net_3_weight_to_fp16
+x
+
+input_3_cast_fp16(
+linear_1_cast_fp16
+
+
+
+ *(
+name 
+
+"
+linear_1_cast_fp16q
+relu
+x
+
+linear_1_cast_fp16%
+input_cast_fp16
+
+
+
+ *%
+name
+
+"
+input_cast_fp16°
+const*
+net_5_weight_to_fp16
+
+
+
+ *@
+val9
+
+
+
+ *#
+@model_path/weights/weight.binÄ,**
+name"
+
+"
+net_5_weight_to_fp16v
+const"
+net_5_bias_to_fp16
+
+
+
+*
+val
+
+
+
+
+:
+Ø*(
+name 
+
+"
+net_5_bias_to_fp16∫
+linear
+bias
+
+net_5_bias_to_fp16"
+weight
+
+net_5_weight_to_fp16
+x
+
+input_cast_fp16(
+linear_2_cast_fp16
+
+
+
+*(
+name 
+
+"
+linear_2_cast_fp16à
+const*
+"linear_2_cast_fp16_to_fp32_dtype_0
+*
+val
+
+
+"
+fp32*8
+name0
+(
+&"$
+"linear_2_cast_fp16_to_fp32_dtype_0ê
+cast/
+dtype&
+$
+"linear_2_cast_fp16_to_fp32_dtype_0
+x
+
+linear_2_cast_fp16
+var_19
+
+
+*
+name
+
+
+"
+cast_0"Â
+	buildInfo◊"
+
+
+ƒ"¡
+6
+!
+
+"
+coremltools-version
+	
+"
+9.0
+@
+)
+!
+"
+coremltools-component-torch
+
+	"
+2.7.0
+E
+(
+ 
+"
+coremltools-source-dialect
+
+"
+TorchScript

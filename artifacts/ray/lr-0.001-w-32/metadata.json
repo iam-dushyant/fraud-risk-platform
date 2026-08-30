@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "epochs": 8,
+  "learning_rate": 0.001,
+  "hidden_width": 32,
+  "rows": 30000,
+  "pr_auc": 0.1420737082161519,
+  "roc_auc": 0.6505176692597112,
+  "train_seconds": 0.08339587500086054,
+  "sha256": "0153f6425f466d11e694daf096b7f621fc9f9adcd90f08c81b29f873fc937d41"
+}

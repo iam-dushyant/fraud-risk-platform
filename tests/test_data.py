@@ -3,7 +3,7 @@ from src.data import FEATURES, TARGET
 
 import torch
 from src.model import FraudMLP
-from src.train import FEATURES
+from src.training_job import FEATURES
 
 import json
 
